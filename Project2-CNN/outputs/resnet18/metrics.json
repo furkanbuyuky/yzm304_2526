@@ -1,0 +1,14 @@
+{
+  "model": "ResNet18",
+  "dataset": "CIFAR-10",
+  "criterion": "CrossEntropyLoss",
+  "optimizer": "Adam",
+  "learning_rate": 0.001,
+  "epochs": 12,
+  "batch_size": 128,
+  "use_pretrained": true,
+  "device": "cuda",
+  "best_test_accuracy": 0.8386,
+  "final_train_accuracy": 0.86316,
+  "final_test_accuracy": 0.8386
+}

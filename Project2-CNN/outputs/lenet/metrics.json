@@ -1,0 +1,13 @@
+{
+  "model": "LeNetLikeCNN",
+  "dataset": "CIFAR-10",
+  "criterion": "CrossEntropyLoss",
+  "optimizer": "Adam",
+  "learning_rate": 0.001,
+  "epochs": 15,
+  "batch_size": 128,
+  "device": "cuda",
+  "best_test_accuracy": 0.6313,
+  "final_train_accuracy": 0.59914,
+  "final_test_accuracy": 0.6313
+}
